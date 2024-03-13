@@ -1,31 +1,27 @@
 See the available data types for asset extraction below and the required nodes to use them.
 
 # Generic Types
-
-## Gfx
 ```yml
+# Gfx
 my_asset:
     symbol: name
     type: gfx
     offset: 0x100
-```
-## Vtx
-```yml
+
+# Vtx
 my_asset:
     symbol: name
     type: vtx
     offset: 0x100
     count: 4      # Number of vertices to generate. One vtx has a size of 0x14
-```
-## Lights
-```yml
+
+# Lights
 my_asset:
     symbol: name
     type: lights
     offset: 0x100
-```
-## Texture
-```yml
+
+# Texture
 my_asset:
   symbol: name
   type: texture
@@ -48,25 +44,22 @@ my_asset:
   type: mk64:course_vtx
   offset: 0x100
   count: 4    # Number of vertices in the array
-```
-## Spawn Data
-```yml
+
+# Spawn Data
 my_asset:
   symbol: name
   type: mk64:spawn_data
   offset: 0x100
   count: 4     # Number of entries in the array.
-```
-## Track Sections
-```yml
+
+# Track Sections
 my_asset:
   symbol: name
   type: mk64:track_sections
   offset: 0x100
   count: 4     # Number of entries in the array.
-```
-## Waypoints
-```yml
+
+# Waypoints
 my_asset:
   symbol: name
   type: mk64:waypoints
