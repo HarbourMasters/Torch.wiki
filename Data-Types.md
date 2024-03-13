@@ -36,7 +36,7 @@ my_asset:
   height: 32
   format: RGBA16  # Valid values: rgba32, ci4, ci8, i4, i8, ia1, ia4, ia8, ia16, tlut
 ```
-Note that games can implement small variations in texture formats, especially with texture palettes.
+Note that games can implement small variations in texture formats, especially with texture palettes. In these cases, custom texture factories or additional editing to the default factory would be required.
 
 # Super Mario 64 Types
 
