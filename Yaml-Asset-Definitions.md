@@ -37,8 +37,8 @@ Note that games can implement small variations in texture formats, especially wi
 # Super Mario 64 Types
 
 # Mario Kart 64 Types
-## Course Vtx
 ```yml
+# Course Vtx
 my_asset:
   symbol: name
   type: mk64:course_vtx
