@@ -74,3 +74,10 @@ my_asset:
   count: 4     # Number of entries in the array.
 ```
 # Starfox 64 Types
+## Environment Settings
+```yml
+my_asset:
+  symbol: name
+  type: sf64:env_settings
+  offset: 0x100
+```
