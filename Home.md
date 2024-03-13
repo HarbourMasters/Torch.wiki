@@ -1,5 +1,5 @@
 Welcome to the Torch wiki!
 
-- [Getting Started](#Getting-Started)
-- [Yaml Asset Structure](#Yaml-Asset-Structure)
-- [Yaml Asset Definitions](#Yaml-Asset-Definitions)
+- [Getting Started](wiki/Getting-Started)
+- [Yaml Asset Structure](wiki/Yaml-Asset-Structure)
+- [Yaml Asset Definitions](wiki/Yaml-Asset-Definitions)
