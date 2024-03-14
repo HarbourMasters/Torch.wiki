@@ -22,7 +22,7 @@ Generates headers.
 Optional commands: `-v` `--verbose` adds offsets and sizes as comments to the C output to help match files.
 
 # Basic Configuration
-Place a `config.yml` in the root of the working directory. Explanation [here](wiki/config)
+Place a `config.yml` in the root of the working directory. Explanation [here](wiki/Config-Yaml)
 
 
 # Extraction
