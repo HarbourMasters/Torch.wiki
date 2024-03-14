@@ -1,5 +1,18 @@
 Presuming a decomp has 
  
+# What is Torch?
+Torch was constructed from the ground up as a flexible asset extractor for use with any decomp. It extracts data on a per file basis from a given yaml. It supports decomp and ports allowing for flawless transition between the two. Torch has no asterisks regarding the progress of a decomp nor what tools are already in-place. Torch can replace the current asset extraction system one file at a time. Torch also allows for modding of assets.
+
+* Torch auto-generates some assets such as vtx and textures when it sees the relevant displaylist.
+
+### What does Torch not do?
+* It does not replace already existing decompilation tools.
+* It does not assist in defining code segments.
+* It does not provide suggestions as to what the data might be.
+* It does not assist with .text C code. Only assets.
+
+The decomper still needs to analyze the data and decide what it is or might be. Then add an entry to the yaml file for extraction.
+
 # Torch Modes
 Torch has three modes; code, binary, and header.
 
